@@ -1,0 +1,156 @@
+{
+  "meta": {
+    "lastTouchedVersion": "2026.3.13",
+    "lastTouchedAt": "2026-03-23T02:41:27.534Z"
+  },
+  "wizard": {
+    "lastRunAt": "2026-03-16T04:38:39.588Z",
+    "lastRunVersion": "2026.3.13",
+    "lastRunCommand": "onboard",
+    "lastRunMode": "local"
+  },
+  "auth": {
+    "profiles": {
+      "openai-codex:default": {
+        "provider": "openai-codex",
+        "mode": "oauth"
+      },
+      "github-copilot:github": {
+        "provider": "github-copilot",
+        "mode": "token"
+      }
+    }
+  },
+  "acp": {
+    "enabled": true,
+    "dispatch": {
+      "enabled": true
+    },
+    "backend": "acpx",
+    "defaultAgent": "codex"
+  },
+  "agents": {
+    "defaults": {
+      "model": {
+        "primary": "openai-codex/gpt-5.3-codex",
+        "fallbacks": [
+          "github-copilot/gpt-4o"
+        ]
+      },
+      "models": {
+        "openai-codex/gpt-5.3-codex": {},
+        "github-copilot/gpt-4o": {}
+      },
+      "workspace": "C:\\Users\\Admin\\.openclaw\\workspace",
+      "compaction": {
+        "mode": "safeguard"
+      },
+      "verboseDefault": "off",
+      "maxConcurrent": 4,
+      "subagents": {
+        "maxConcurrent": 8
+      }
+    }
+  },
+  "tools": {
+    "profile": "full",
+    "web": {
+      "search": {
+        "provider": "gemini"
+      }
+    },
+    "sessions": {
+      "visibility": "all"
+    },
+    "agentToAgent": {
+      "enabled": true,
+      "allow": [
+        "codex",
+        "main"
+      ]
+    }
+  },
+  "messages": {
+    "ackReactionScope": "group-mentions"
+  },
+  "commands": {
+    "native": "auto",
+    "nativeSkills": "auto",
+    "restart": true,
+    "ownerDisplay": "raw"
+  },
+  "session": {
+    "dmScope": "per-channel-peer"
+  },
+  "channels": {
+    "telegram": {
+      "enabled": true,
+      "dmPolicy": "pairing",
+      "botToken": "8642624709:AAEnU_flgf5fsJGkxu9zmHWpWeK0ZVa5wa4",
+      "groupPolicy": "open",
+      "streaming": "partial"
+    }
+  },
+  "gateway": {
+    "port": 18789,
+    "mode": "local",
+    "bind": "loopback",
+    "auth": {
+      "mode": "token",
+      "token": "b2571595a1160378f066ad56fdd5d5d9b405c15224a49e00"
+    },
+    "tailscale": {
+      "mode": "off",
+      "resetOnExit": false
+    }
+  },
+  "skills": {
+    "entries": {
+      "goplaces": {
+        "apiKey": "AIzaSyDlQL1bma5dqnJfY40P059l9EB8EyDb3Vg"
+      }
+    }
+  },
+  "plugins": {
+    "allow": [
+      "telegram",
+      "zalouser",
+      "acpx"
+    ],
+    "load": {
+      "paths": [
+        "C:\\Users\\Admin\\AppData\\Roaming\\npm\\node_modules\\openclaw\\extensions\\zalouser"
+      ]
+    },
+    "entries": {
+      "telegram": {
+        "enabled": true
+      },
+      "zalo": {
+        "enabled": false
+      },
+      "zalouser": {
+        "enabled": true
+      },
+      "ollama": {
+        "enabled": false
+      },
+      "acpx": {
+        "enabled": true,
+        "config": {
+          "command": "acpx",
+          "expectedVersion": "any"
+        }
+      }
+    },
+    "installs": {
+      "zalouser": {
+        "source": "path",
+        "spec": "zalouser",
+        "sourcePath": "C:\\Users\\Admin\\AppData\\Roaming\\npm\\node_modules\\openclaw\\extensions\\zalouser",
+        "installPath": "C:\\Users\\Admin\\AppData\\Roaming\\npm\\node_modules\\openclaw\\extensions\\zalouser",
+        "installedAt": "2026-03-16T07:42:47.401Z"
+      }
+    }
+  }
+}
